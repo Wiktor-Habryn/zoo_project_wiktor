@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Zoo Garden - System Zarządzania Ogrodem Zoologicznym
 
 ## 1. Opis projektu
@@ -65,3 +66,24 @@ System będzie wspierał następujące operacje biznesowe:
 ---
 ## Historia zmian
 * **2026-03-28**: Wersja inicjalna projektu. Przygotowanie pełnej specyfikacji README.md zgodnie z wymaganiami Etapu 1.
+=======
+
+User Story 1
+
+As a zookeeper
+I want to assign animals to enclosures
+So that animals are kept in appropriate habitats
+
+User Story 2
+
+As a veterinarian
+I want to access the list of animals
+So that I can monitor their health
+
+
+User Story 3
+
+As a guide
+I want to view enclosures
+So that I can show them to visitors
+>>>>>>> upstream/main
