@@ -1,10 +1,10 @@
-from abc import ABC, abstractmethod
+from .employee import Employee
 
-class Employee(ABC):
+class Guide(Employee):
+    def __init__(self, name: str, languages: list):
+        super().__init__(name)
+        self.languages = languages
 
-    def __init__(self, name):
-        self.name = name
-
-    @abstractmethod
     def perform_duty(self):
-        pass
+        langs = ", ".join(self.languages)
+        return f"{self.name} is leading a tour in: {langs}."
